@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tilly the Tiger uploader</title>
+<style>
+  :root { --cream:#fff9e9; --ink:#35543f; --muted:#606a5c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink);
+         font:18px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; }
+  p, li { color: #2f4436; }
+  .lede { color: var(--muted); font-size: 1.05rem; margin-top:0; }
+  a { color: #1f6b46; }
+  hr { border:0; border-top:1px solid #e6dfc9; margin:3rem 0; }
+  footer { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tilly the Tiger uploader</h1>
+  <p class="lede">A private publishing tool for the Tilly the Tiger read-aloud channel.</p>
+
+  <p>Tilly the Tiger uploader is a small, single-user tool. It uploads the
+  channel owner's own read-along videos to their own YouTube channel, sets each
+  video's cover image, adds the video to the series playlist, and keeps the
+  channel description and keywords up to date.</p>
+
+  <p>It is not a public service, has no sign-up, and does not act on behalf of
+  anyone other than the channel owner. It runs on the owner's computer and
+  talks only to the YouTube Data API.</p>
+
+  <h2>What it is used for</h2>
+  <ul>
+    <li>Uploading finished picture-book read-along videos to the owner's channel.</li>
+    <li>Setting titles, descriptions, tags, thumbnails and audience settings on those videos.</li>
+    <li>Adding the videos to the channel's own series playlist.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>The tool accesses only the channel owner's own account, and stores nothing
+  beyond an access token on the owner's machine. See the
+  <a href="privacy.html">privacy policy</a> for the specifics.</p>
+
+  <hr>
+  <footer>Tilly the Tiger uploader · contact
+  <a href="mailto:benjaminmogensen@gmail.com">benjaminmogensen@gmail.com</a></footer>
+</main>
+</body>
+</html>
